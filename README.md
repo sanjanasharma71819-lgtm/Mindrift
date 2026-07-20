@@ -27,7 +27,7 @@ An AI-powered mental wellness platform that helps users monitor emotional well-b
 - TypeScript
 - Vite
 - Tailwind CSS
-- Shadcn UI
+
 
 ### Backend
 - Node.js
