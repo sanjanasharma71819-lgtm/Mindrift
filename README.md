@@ -1,106 +1,148 @@
-# 🧠 MINDRIFT
+# 🌊 MINDRIFT
+### AI-Powered Mental Wellness Platform
 
-An AI-powered mental wellness platform that helps users monitor emotional well-being through facial emotion detection, gesture recognition, personalized insights, and an intelligent chatbot.
+🏆 **Top 5 Winning Project** – Dev Gathering 2026 Hackathon  
+Built to make mental wellness more accessible through AI, emotion recognition, and personalized wellness support.
 
 ---
 
-## 🚀 Features
+## 📖 Overview
 
-- 🤖 AI Virtual Wellness Assistant
+MINDRIFT is an AI-powered mental wellness platform designed to provide users with intelligent emotional support, mood tracking, wellness insights, and interactive AI conversations.
+
+The platform combines Artificial Intelligence, Computer Vision, Facial Emotion Recognition, Hand Gesture Recognition, and Predictive Analytics to create a personalized mental wellness experience.
+
+---
+
+## ✨ Key Features
+
+- 🤖 AI Mental Wellness Assistant
 - 😊 Facial Emotion Detection
 - ✋ Hand Gesture Recognition
-- 💬 AI Chat Support
-- 📊 Mood Analytics Dashboard
-- 📅 Daily Mood Tracking
-- 🔔 Smart Notifications & Reminders
-- 📈 Predictive Wellness Insights
-- 👤 User Authentication
-- 📱 Responsive UI
-- ☁️ REST API Integration
+- 📊 Mood Tracking & Analytics Dashboard
+- 🧠 Predictive Wellness Insights
+- 🎯 Personalized Recommendations
+- 🔔 Smart Notifications & Daily Check-ins
+- 🏅 Gamification & Reward System
+- 🔐 Secure JWT Authentication
+- 👤 User Profile Management
+- 📅 Smart Schedule & Wellness Planner
 
 ---
 
-## 🛠 Tech Stack
+## 🛠️ Tech Stack
 
 ### Frontend
 - React.js
 - TypeScript
-- Vite
 - Tailwind CSS
-
+- Vite
 
 ### Backend
 - Node.js
 - Express.js
 - MongoDB
-- JWT Authentication
+- Mongoose
 
 ### AI & ML
-- Face Emotion Detection
-- Gesture Recognition
-- AI Chat Integration
+- Google Gemini API
+- Computer Vision
+- Facial Emotion Recognition
+- Hand Gesture Recognition
+
+### Authentication
+- JWT Authentication
 
 ---
 
 ## 📂 Project Structure
 
 ```
-MINDRIFT-PROJECT
+MINDRIFT
 │
-├── src/                # Frontend
-├── backend/            # Backend
-├── public/
-├── package.json
+├── frontend
+│   ├── src
+│   ├── public
+│   └── ...
+│
+├── mindrift-backend
+│   ├── controllers
+│   ├── models
+│   ├── routes
+│   ├── middleware
+│   └── ...
+│
 └── README.md
 ```
 
+
+
+
 ---
 
-## ⚙️ Installation
-
-### Clone Repository
+### Frontend
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/MINDRIFT-PROJECT.git
-```
-
-### Install Frontend
-
-```bash
+cd frontend
 npm install
 npm run dev
 ```
 
-### Install Backend
+---
+
+### Backend
 
 ```bash
-cd backend
+cd mindrift-backend
 npm install
 npm start
 ```
 
 ---
 
-## 🌟 Key Functionalities
+## 🔑 Environment Variables
 
-- AI-powered chatbot assistance
-- Emotion detection using facial expressions
-- Gesture-based interaction
-- Mental wellness analytics
-- Mood history visualization
-- Personalized recommendations
-- Secure login & signup
-- Real-time notifications
+Create a `.env` file inside **mindrift-backend**
+
+```env
+PORT=5000
+MONGODB_URI=your_mongodb_uri
+JWT_SECRET=your_secret
+GEMINI_API_KEY=your_api_key
+```
+
+> ⚠️ Never commit your `.env` file.
+
+---
+
+## 📸 Features Showcase
+
+- AI Chat Assitant
+- Emotion Recognition
+- Hand Gesture Recognition
+- Mood Analytics Dashboard
+- Predictive Wellness Insights
+- Daily Wellness Tracking
+- Smart Notifications
+- Secure Authentication
+
+*(Project screenshots and demo GIFs can be added here.)*
+
+---
+
+## 🏆 Achievement
+
+🏅 **Top 5 Winning Team**
+
+**Dev Gathering 2026 Hackathon**
+
+Organized by **MLSA MIET**
 
 ---
 
 ## 👩‍💻 Contributors
 
 ### Sanjana Sharma
-**Project Owner & Frontend Developer**
-
-Responsible for:
-
 - Frontend Development
 - UI/UX Design
 - AI Avatar Integration
@@ -110,81 +152,29 @@ Responsible for:
 - Dashboard Development
 - Responsive Design
 
----
-
-### Avika Chaudhary 
-**Backend Developer**
-
-Responsible for:
-
+### Avika Chaudhary
 - Backend Development
+- Database Design
 - REST APIs
-- MongoDB Database
+- AI Integration
 - Authentication
-- Server Configuration
-
+- System Architecture
 ---
 
-## ⭐ Future Enhancements
+## 📌 Future Enhancements
 
-- Voice Emotion Detection
-- AI Therapy Recommendation
+- Therapist Recommendation System
 - Wearable Device Integration
-- Mobile Application
-- Doctor Dashboard
-- Video Counselling
+- AI Wellness Reports
+- live location tracking
+- Alert notification
 
 ---
 
-## 📜 License
+## ⭐ Support
 
-This project is developed for educational and demonstration purposes.
+If you found this project useful, consider giving it a ⭐ on GitHub.
 
+---
 
-
-
-
-
-
-Also create these files
-📄 LICENSE
-
-Choose
-
-MIT License
-
-GitHub can generate it automatically.
-
-📄 .gitignore
-
-Make sure it contains:
-
-node_modules/
-.env
-dist/
-build/
-coverage/
-⭐ Pin this repository
-
-After uploading:
-
-Go to
-
-GitHub Profile → Customize your pins → Pin MINDRIFT-PROJECT
-
-Recruiters will see it first.
-
-📷 Add these screenshots to the README
-
-Include:
-
-🏠 Dashboard
-😊 Emotion Detection
-🤖 AI Chatbot
-📊 Analytics
-📅 Mood Tracker
-👤 Profile
-
-It makes the repository much more attractive.
-
-⭐ Add these GitHub Topics
+Made with ❤️ by Team MINDRIFT
