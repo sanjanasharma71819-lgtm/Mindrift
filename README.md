@@ -112,7 +112,7 @@ Responsible for:
 
 ---
 
-### Teammate Name
+### Avika Chaudhary 
 **Backend Developer**
 
 Responsible for:
